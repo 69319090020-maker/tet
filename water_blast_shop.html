@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WATER BLAST | ร้านปืนฉีดน้ำของเล่น</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Tahoma",sans-serif;background:#eef8ff;color:#17324d}
+header{background:linear-gradient(135deg,#0066ff,#00bcd4);color:white;padding:22px 7%;position:sticky;top:0;z-index:10;box-shadow:0 4px 18px #0002}
+nav{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-size:28px;font-weight:bold}
+nav a{color:white;text-decoration:none;margin-left:18px;font-weight:bold}
+.hero{padding:70px 7%;display:grid;grid-template-columns:1.2fr 1fr;gap:35px;align-items:center;background:linear-gradient(135deg,#dff6ff,#fff)}
+.hero h1{font-size:48px;color:#0066cc;margin-bottom:15px}
+.hero p{font-size:19px;line-height:1.8}
+.btn{display:inline-block;margin-top:20px;padding:13px 24px;border:0;border-radius:30px;background:#ff7a00;color:white;text-decoration:none;font-weight:bold;cursor:pointer}
+.hero-card{background:white;padding:28px;border-radius:25px;box-shadow:0 12px 35px #1688c326;text-align:center}
+.hero-card .emoji{font-size:130px}
+section{padding:55px 7%}
+.title{text-align:center;margin-bottom:30px}
+.title h2{font-size:34px;color:#0066cc}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.card{background:white;border-radius:18px;overflow:hidden;box-shadow:0 7px 25px #17324d18;transition:.25s}
+.card:hover{transform:translateY(-7px)}
+.card img{width:100%;height:190px;object-fit:cover}
+.card-body{padding:18px}
+.price{font-size:23px;color:#f4511e;font-weight:bold;margin:10px 0}
+.card button{width:100%;padding:11px;border:0;border-radius:10px;background:#0066ff;color:white;font-weight:bold;cursor:pointer}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.panel{background:white;padding:25px;border-radius:18px;box-shadow:0 5px 20px #0001}
+.panel h3{color:#0066cc;margin-bottom:15px}
+table{width:100%;border-collapse:collapse;background:white}
+th,td{padding:13px;border:1px solid #b9d9ed;text-align:left}
+th{background:#0066cc;color:white}
+form{display:grid;gap:13px}
+input,select,textarea{padding:12px;border:1px solid #a8c9dc;border-radius:9px;font:inherit}
+textarea{min-height:100px}
+footer{background:#082b49;color:white;text-align:center;padding:28px}
+audio{width:100%;margin-top:12px}
+video{width:100%;border-radius:15px;background:#111}
+.note{background:#fff5df;padding:14px;border-left:5px solid #ff9800;border-radius:8px;margin-top:18px}
+@media(max-width:900px){.products{grid-template-columns:repeat(2,1fr)}.hero,.info{grid-template-columns:1fr}}
+@media(max-width:600px){.products{grid-template-columns:1fr}nav a{display:none}.hero h1{font-size:36px}}
+</style>
+</head>
+<body>
+
+<header>
+<nav>
+<div class="logo">💦 WATER BLAST</div>
+<div>
+<a href="#home">หน้าแรก</a>
+<a href="#products">สินค้า</a>
+<a href="#video">วิดีโอ</a>
+<a href="#order">สั่งซื้อ</a>
+</div>
+</nav>
+</header>
+
+<main id="home">
+<section class="hero">
+<div>
+<h1>ปืนฉีดน้ำของเล่น</h1>
+<p><b>สนุก ปลอดภัย สีสันสดใส</b> สำหรับกิจกรรมกลางแจ้งและเทศกาลสงกรานต์
+เว็บไซต์ตัวอย่างร้านค้าออนไลน์สำหรับนำไปใช้เป็นโครงงาน HTML/CSS/JavaScript</p>
+<a class="btn" href="#products">ดูสินค้าทั้งหมด</a>
+<div class="note">⚠️ สินค้าทั้งหมดเป็นของเล่น ไม่ใช่อาวุธจริง ใช้ตามคำแนะนำและอยู่ภายใต้การดูแลของผู้ปกครองเมื่อเหมาะสม</div>
+</div>
+<div class="hero-card">
+<div class="emoji">🔫💦</div>
+<h2>WATER BLAST SHOP</h2>
+<p>เลือกแบบที่ชอบ แล้วกด “ดูรายละเอียด”</p>
+</div>
+</section>
+
+<section id="products">
+<div class="title"><h2>🛒 สินค้าแนะนำ</h2><p>รูปภาพตัวอย่าง 4 รายการ พร้อมราคาและรายละเอียด</p></div>
+<div class="products">
+
+<article class="card">
+<img src="https://images.unsplash.com/photo-1594736797933-d0501ba2fe65?auto=format&fit=crop&w=900&q=80" alt="ของเล่นกลางแจ้ง">
+<div class="card-body"><h3>Water Blaster Mini</h3><p>ปืนฉีดน้ำขนาดกะทัดรัด เหมาะสำหรับเล่นกลางแจ้ง</p><div class="price">฿199</div><button onclick="showDetail('Water Blaster Mini','฿199','ขนาดเล็ก น้ำหนักเบา เหมาะสำหรับพกพา')">ดูรายละเอียด</button></div>
+</article>
+
+<article class="card">
+<img src="https://images.unsplash.com/photo-1560089000-7433a4ebbd64?auto=format&fit=crop&w=900&q=80" alt="ของเล่นสีสันสดใส">
+<div class="card-body"><h3>Water Blaster Pro</h3><p>ดีไซน์สีสดใส จับถนัดมือ เหมาะกับกิจกรรมครอบครัว</p><div class="price">฿349</div><button onclick="showDetail('Water Blaster Pro','฿349','ดีไซน์จับถนัดมือ พร้อมถังน้ำขนาดใหญ่ขึ้น')">ดูรายละเอียด</button></div>
+</article>
+
+<article class="card">
+<img src="https://images.unsplash.com/photo-1587654780291-39c9404d746b?auto=format&fit=crop&w=900&q=80" alt="ของเล่นเด็ก">
+<div class="card-body"><h3>Summer Splash</h3><p>ของเล่นฉีดน้ำธีมฤดูร้อน สีสันสนุกสนาน</p><div class="price">฿279</div><button onclick="showDetail('Summer Splash','฿279','น้ำหนักเบา สีสันสดใส เหมาะสำหรับเล่นในบริเวณปลอดภัย')">ดูรายละเอียด</button></div>
+</article>
+
+<article class="card">
+<img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=900&q=80" alt="ของเล่นพลาสติก">
+<div class="card-body"><h3>Family Splash</h3><p>รุ่นใหญ่สำหรับกิจกรรมเล่นน้ำกับครอบครัว</p><div class="price">฿499</div><button onclick="showDetail('Family Splash','฿499','ความจุน้ำมากขึ้น เหมาะสำหรับกิจกรรมกลางแจ้ง')">ดูรายละเอียด</button></div>
+</article>
+
+</div>
+</section>
+
+<section>
+<div class="title"><h2>📋 ตารางราคา</h2></div>
+<table>
+<tr><th>สินค้า</th><th>ประเภท</th><th>ราคา</th><th>สถานะ</th></tr>
+<tr><td>Water Blaster Mini</td><td>ปืนฉีดน้ำของเล่น</td><td>฿199</td><td>มีสินค้า</td></tr>
+<tr><td>Water Blaster Pro</td><td>ปืนฉีดน้ำของเล่น</td><td>฿349</td><td>มีสินค้า</td></tr>
+<tr><td>Summer Splash</td><td>ปืนฉีดน้ำของเล่น</td><td>฿279</td><td>มีสินค้า</td></tr>
+<tr><td>Family Splash</td><td>ปืนฉีดน้ำของเล่น</td><td>฿499</td><td>มีสินค้า</td></tr>
+</table>
+</section>
+
+<section id="video">
+<div class="title"><h2>🎬 วิดีโอแนะนำสินค้า</h2><p>สามารถเปลี่ยนไฟล์ video.mp4 เป็นวิดีโอขายสินค้าของร้านได้</p></div>
+<div class="info">
+<div class="panel">
+<h3>วิดีโอการขาย</h3>
+<video controls poster="https://images.unsplash.com/photo-1523413651479-597eb2da0ad6?auto=format&fit=crop&w=1000&q=80">
+<source src="video.mp4" type="video/mp4">
+เบราว์เซอร์ของคุณไม่รองรับวิดีโอ
+</video>
+<p style="margin-top:10px">ใส่ไฟล์ <b>video.mp4</b> ไว้โฟลเดอร์เดียวกับไฟล์ HTML เพื่อให้วิดีโอเล่นได้</p>
+</div>
+<div class="panel">
+<h3>🔊 เสียงประกอบร้าน</h3>
+<p>ใส่ไฟล์ <b>shop-music.mp3</b> ไว้ในโฟลเดอร์เดียวกัน แล้วกดเล่นได้</p>
+<audio controls>
+<source src="shop-music.mp3" type="audio/mpeg">
+เบราว์เซอร์ของคุณไม่รองรับเสียง
+</audio>
+<div class="note">แนะนำให้ใช้เสียงที่คุณสร้างหรือมีสิทธิ์ใช้งาน และไม่ควรเปิดเสียงอัตโนมัติ</div>
+</div>
+</div>
+</section>
+
+<section id="order">
+<div class="title"><h2>📝 แบบฟอร์มสั่งซื้อ</h2><p>ตัวอย่างฟอร์มสำหรับโครงงาน</p></div>
+<div class="panel">
+<form onsubmit="submitOrder(event)">
+<label>ชื่อผู้สั่งซื้อ</label>
+<input id="name" required placeholder="กรอกชื่อ">
+<label>เลือกสินค้า</label>
+<select id="product" required>
+<option value="">-- เลือกสินค้า --</option>
+<option>Water Blaster Mini - ฿199</option>
+<option>Water Blaster Pro - ฿349</option>
+<option>Summer Splash - ฿279</option>
+<option>Family Splash - ฿499</option>
+</select>
+<label>จำนวน</label>
+<input id="qty" type="number" min="1" value="1" required>
+<label>ช่องทางติดต่อ</label>
+<input id="contact" required placeholder="เบอร์โทรหรืออีเมล">
+<label>หมายเหตุ</label>
+<textarea id="message" placeholder="รายละเอียดเพิ่มเติม"></textarea>
+<button class="btn" type="submit">ส่งคำสั่งซื้อ</button>
+</form>
+</div>
+</section>
+</main>
+
+<footer>
+<p><b>WATER BLAST SHOP</b> | เว็บไซต์ตัวอย่างเพื่อการศึกษา</p>
+<p>© 2026 All Rights Reserved</p>
+</footer>
+
+<script>
+function showDetail(name,price,detail){
+ alert('สินค้า: '+name+'\\nราคา: '+price+'\\nรายละเอียด: '+detail);
+}
+function submitOrder(e){
+ e.preventDefault();
+ const name=document.getElementById('name').value;
+ const product=document.getElementById('product').value;
+ const qty=document.getElementById('qty').value;
+ alert('รับข้อมูลเรียบร้อย!\\nคุณ '+name+' เลือก '+product+' จำนวน '+qty+' ชิ้น\\nหมายเหตุ: ฟอร์มนี้เป็นระบบตัวอย่าง ยังไม่ได้เชื่อมต่อระบบชำระเงินจริง');
+}
+</script>
+</body>
+</html>
